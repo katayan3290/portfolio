@@ -69,6 +69,7 @@ title: "自己紹介・ポートフォリオ"
 
 - SSG:Eleventy(11ty) [https://www.11ty.dev/](https://www.11ty.dev/)
 - Editor:Hubble [https://www.hubble.md/](https://www.hubble.md/)
-- Hosting:GitHubPages
+- Hosting:GitHub Pages
+- CD/CI:GitHub Actions
 - Others:GeminiCli
 
