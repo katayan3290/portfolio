@@ -1,0 +1,52 @@
+/* css/style.css */
+/* 基本設定 */
+body {
+  font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;
+  line-height: 1.8;
+  color: #333333;
+  max-width: 840px;
+  margin: 0 auto;
+  padding: 32px 20px;
+  background-color: #fcfcfc;
+}
+
+/* 見出しの装飾 */
+h1 {
+  font-size: 2rem;
+  border-bottom: 3px solid #2c3e50;
+  padding-bottom: 8px;
+  margin-bottom: 24px;
+}
+
+h2 {
+  font-size: 1.4rem;
+  color: #2c3e50;
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 6px;
+  margin-top: 40px;
+  margin-bottom: 16px;
+}
+
+/* 本文とリストの整形 */
+p, li {
+  font-size: 1rem;
+  word-break: break-word; /* 意図しない改行落ちを防止 */
+}
+
+ul {
+  padding-left: 20px;
+  margin-bottom: 20px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+/* 今日のメッセージなどの強調枠 */
+blockquote, .message-box {
+  background-color: #f0f4f8;
+  border-left: 4px solid #3498db;
+  padding: 16px 20px;
+  margin: 20px 0;
+  border-radius: 4px;
+}
